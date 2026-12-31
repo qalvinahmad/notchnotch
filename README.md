@@ -58,6 +58,18 @@ A short video is also available: [media/promo.mp4](media/promo.mp4).
 | Backend | Blueprin API (accounts, agents, chat sessions) |
 | Landing page | Next.js, React, TypeScript, hosted on Vercel |
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
+## Source code
+
+The source code is kept in a **private repository**. It is available on request for hiring and
+client reviews.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
+
 ## Credits
 
 NotchNotch builds on the open-source NotchNotch macOS app by Jordy Spruit (MIT license). The shelf, basket, clipboard manager, media player and system HUDs come from that base. The agent, system, ports, Today, AI-on-copy, ambient light and Rust core features were added in this project.
